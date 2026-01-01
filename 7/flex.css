@@ -1,0 +1,71 @@
+.flex{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+body{
+    perspective: 600px;
+}
+
+.box{
+    width: 18%;
+}
+
+p{
+    background-color: rgb(203, 213, 213);
+    border-radius: 30px;
+    width: fit-content;
+    padding:2px;
+    margin: 1%;
+    height: 10px;
+    transition: height 10s ,background-color 5s, transform 5s;  
+}
+
+p:hover{
+    background-color: rgb(96, 233, 153);
+    height: 100px;  
+    transform: scale(4); 
+    align-items: center; 
+    transform-origin: center;
+}
+
+.card{
+    height: 25rem;
+    width: 25%;
+    margin: 5% auto;
+    background-color: black;
+    position: relative;
+}
+
+.w-100{
+    width:100%;
+    height:100%;
+    position: absolute;
+    backface-visibility: hidden;
+    transition:transform 10s;
+    padding:1%
+}
+
+.front{
+    background-color: aquamarine;
+    
+}
+
+.back{
+    background-color: rgb(190, 89, 185);
+    transform: rotateX(180deg);
+}
+
+.card:hover .front {
+    transform: rotateX(180deg);
+}
+
+.card:hover .back{
+    transform: rotateX(0deg);
+}
+
+.card:hover .front {
+    transform: rotateX(180deg);
+}
+

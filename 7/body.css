@@ -1,0 +1,147 @@
+.body{
+    perspective: 600;
+}
+
+section{
+    background-image: url(../7/yellow.jpg);
+    background-size: cover;
+    width: 50%;
+    justify-self: center;
+    height: 100%;
+}
+
+.card{
+    height:100%;
+    width:50%;
+    position: relative;
+    border-radius: 30px;
+    justify-self: center;
+}
+
+.w-100{
+    width:100%;
+}
+
+.f-b{ 
+    height:100%;    
+    backface-visibility: hidden;
+    transition:transform 1s;
+    padding:1%;
+    border-radius: 30px;
+}
+
+.pstn-abs{
+    position: absolute;
+}
+
+.inline-block{
+    display: inline-block;
+}
+
+.round{
+    border-radius: 100%;
+}
+
+
+.frnt-arrw{
+    border: solid #19ABFE;
+    background-color: black;
+}
+
+.bck-arrw{
+    background-color: #ffff;
+    border: none;
+}
+
+.txt{
+    bottom: 5px;
+    height: fit-content;
+    width: 100%;
+    transition: all 1s;
+    color: white;
+    vertical-align: middle;
+    z-index: 3;
+    background-color: black;
+    border-radius: 30px;
+    transition: transform 0.2s;
+}
+
+h2{
+    width: 50%;
+    padding-left: 10%;
+    padding-right: 10%;
+    transition: transform 1s;
+}
+
+button{
+    backface-visibility: hidden;
+}
+
+.front{
+    background-image: url(../7/buildings.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 1;
+}
+
+.back{
+    background-color: white;
+    transform: rotateY(180deg);
+    align-items: center;   
+    transition: transform 1s;
+}
+
+.bck-btn{
+    transform: rotateY(180deg);
+    transition: transform 1s;
+}
+.map{
+    padding: 25% 10%;
+}
+
+.bck-txt{
+    width: 80%;
+    text-align: left;
+    padding: 30% 10% 20%;
+    vertical-align: middle;
+}
+
+.btm-bck{
+    text-align: right;
+    padding: 10%;
+}
+
+h3{
+    vertical-align: middle;
+}
+
+.card:hover .front {
+    transform: rotateY(180deg);
+}
+
+.card:hover .back{
+    transform: rotateY(0deg);
+}
+
+.card:hover .front {
+    transform: rotateY(180deg);
+}
+
+.card:hover .txt{
+    color: black;
+    transform: scale(1);
+    background-color: white;
+    top:30%;
+}
+
+.card:hover .h2{
+    transform: rotateY(360deg);
+}
+
+.card:hover .frnt-btn{
+    transform: rotateY(180deg);
+}
+
+.card:hover .bck-btn{
+    transform: rotateY(0deg);
+}
